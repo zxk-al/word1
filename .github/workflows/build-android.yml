@@ -19,7 +19,6 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      # 给cap二进制增加可执行权限，直接调用node_modules里的cap，不走npx
       - name: Capacitor sync
         run: |
           chmod +x ./node_modules/.bin/cap
@@ -34,6 +33,7 @@ jobs:
       - name: Build APK
         run: |
           cd android
+          chmod +x gradlew
           ./gradlew assembleDebug
 
       - name: Upload APK
