@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">wordReader</string>
+    <string name="title_activity_main">wordReader</string>
+    <string name="package_name">com.study.wordreader</string>
+    <string name="custom_url_scheme">com.study.wordreader</string>
+</resources>
