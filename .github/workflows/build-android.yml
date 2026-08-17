@@ -24,10 +24,11 @@ jobs:
           chmod +x ./node_modules/.bin/cap
           ./node_modules/.bin/cap sync
 
-      - name: Setup JDK 17
+      # 改成JDK 21，解决 invalid source release:21
+      - name: Setup JDK 21
         uses: actions/setup-java@v4
         with:
-          java-version: '17'
+          java-version: '21'
           distribution: 'temurin'
 
       - name: Build APK
